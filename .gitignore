@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Book2Kindle local outputs and local config
+输出/
+config.json
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

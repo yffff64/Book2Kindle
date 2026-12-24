@@ -1,0 +1,7 @@
+# Book2Kindle 运行依赖（Python 3.10+）
+# 说明：DOCX / TXT / HTML / Markdown 解析只使用 Python 标准库；
+#       PDF 转换需要 PyMuPDF；封面生成需要 Pillow；旧版 .doc 需要 Windows 上的 Microsoft Word + pywin32。
+pymupdf>=1.24
+Pillow>=9.0
+# 可选：仅在需要转换旧版 .doc 时安装（Windows + Microsoft Word）
+# pywin32>=306
